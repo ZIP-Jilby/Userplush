@@ -1,5 +1,5 @@
 # Userplush
-自己満で作ったプラグインです　Minecraft Java(26.3) Paperで使えます
+自己満で作ったプラグインです　Minecraft Java(26.3) PaperMCで使えます
 とりあえずjarを読み込んで使ってね
 
 /plush サイズ UUIDでプレイヤーを模したぬいぐるみが貰え
