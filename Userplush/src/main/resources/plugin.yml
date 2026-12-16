@@ -1,0 +1,7 @@
+name: Userplush
+version: '${version}'
+main: dev.example.userplush.UserplushPlugin
+api-version: '26.3'
+permissions:
+  minimannequin.give:
+    default: op
